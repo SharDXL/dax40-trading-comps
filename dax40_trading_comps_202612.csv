@@ -1,41 +1,41 @@
 Ticker,Company,Sector,EV (EUR bn),EBITDA (EUR bn),Revenue (EUR bn),Mkt Cap (EUR bn),EV/EBITDA (x),EV/Revenue (x),P/E (x),Data Flag
-SAP.DE,SAP SE,Technology,219.8,12.3,39.4,218.4,17.9,5.6,27.8,OK
-IFX.DE,Infineon Technologies,Technology,66.4,4.0,16.4,59.0,16.7,4.1,39.8,OK
-SHL.DE,Siemens Healthineers,Healthcare,62.1,4.1,23.6,50.0,15.2,2.6,22.7,OK
-SRT.DE,Sartorius AG,Healthcare,21.5,1.0,3.7,16.7,22.0,5.9,77.8,OK
-MRK.DE,Merck KGaA,Healthcare,76.6,6.1,21.4,68.9,12.7,3.6,35.9,OK
-BAYN.DE,Bayer AG,Healthcare,88.2,11.5,45.8,53.9,7.7,1.9,,OK
-FRE.DE,Fresenius SE,Healthcare,40.4,3.1,23.6,,13.0,1.7,18.8,OK
-QIA.DE,Qiagen NV,Healthcare,10.2,0.8,2.1,9.4,13.5,4.8,28.5,OK
-SIE.DE,Siemens AG,Industrials,246.5,13.5,83.4,202.6,18.2,3.0,24.7,OK
-ENR.DE,Siemens Energy,Industrials,101.8,6.5,44.2,107.7,15.7,2.3,29.0,OK
-RHM.DE,Rheinmetall AG,Industrials,41.0,2.5,12.3,36.3,16.4,3.3,27.4,OK
-MTX.DE,MTU Aero Engines,Industrials,19.8,1.4,9.5,18.5,13.9,2.1,19.8,OK
-KGX.DE,KION Group,Industrials,11.6,1.7,11.6,4.1,6.7,1.0,11.0,OK
-HEI.DE,Heidelberg Materials,Industrials,42.3,4.1,21.7,33.1,10.4,1.9,16.4,OK
-BNR.DE,Brenntag SE,Industrials,11.2,1.1,15.7,8.2,10.3,0.7,21.6,OK
-AIR.DE,Airbus SE,Industrials,160.5,9.0,76.6,156.5,17.9,2.1,25.4,OK
-BMW.DE,BMW AG,Automotive,138.8,13.3,126.2,34.1,10.4,1.1,5.7,EV adj. reqd
-MBG.DE,Mercedes-Benz Group,Automotive,113.1,13.1,128.1,35.6,8.6,0.9,6.6,EV adj. reqd
-CON.DE,Continental AG,Automotive,20.9,3.5,18.4,,6.0,1.1,18.7,EV adj. reqd
-DTG.DE,Daimler Truck,Automotive,53.1,4.2,46.6,34.3,12.6,1.1,24.8,EV adj. reqd
-PAH3.DE,Porsche SE,Automotive,12.2,-0.1,,7.1,-200.9,,,N/M – holding co
-P911.DE,Porsche AG,Automotive,45.1,5.0,34.7,41.5,9.0,1.3,19.0,OK
-VOW3.DE,Volkswagen AG,Automotive,259.0,28.8,316.6,31.9,9.0,0.8,30.2,EV adj. reqd
-ALV.DE,Allianz SE,Financials,152.9,20.0,119.6,176.4,7.7,1.3,15.5,N/M – insurer
-MUV2.DE,Munich Re,Financials,73.0,,63.3,73.3,,1.2,10.8,N/M – insurer
-DBK.DE,Deutsche Bank,Financials,-38.1,,30.7,56.2,,-1.2,8.9,N/M – bank
-CBK.DE,Commerzbank,Financials,-33.4,,12.1,33.5,,-2.8,10.9,N/M – bank
-DB1.DE,Deutsche Boerse,Financials,,3.5,8.0,56.7,,,26.3,OK
-HNR1.DE,Hannover Re,Financials,32.3,3.4,22.8,36.1,9.5,1.4,13.0,N/M – insurer
-VNA.DE,Vonovia SE,Financials,61.4,2.3,6.0,15.5,26.4,10.3,9.9,N/M – REIT
-BAS.DE,BASF SE,Chemicals,63.5,6.3,63.6,44.4,10.2,1.0,22.9,OK
-SY1.DE,Symrise AG,Chemicals,15.4,0.7,4.9,13.6,21.0,3.1,55.6,OK
-BEI.DE,Beiersdorf AG,Consumer,15.2,1.6,9.6,18.1,9.6,1.6,19.4,OK
-HEN3.DE,Henkel AG,Consumer,38.6,3.3,20.4,36.0,11.9,1.9,19.0,OK
-ZAL.DE,Zalando SE,Consumer,7.3,0.7,13.7,7.0,10.3,0.5,124.3,OK
-ADS.DE,Adidas AG,Consumer,34.3,3.0,26.7,29.1,11.6,1.3,18.6,OK
-RWE.DE,RWE AG,Energy,66.6,1.0,16.9,46.9,66.4,3.9,60.8,OK
-EOAN.DE,E.ON SE,Energy,97.3,11.0,76.2,51.0,8.9,1.3,11.6,OK
-DTE.DE,Deutsche Telekom,Telecom,297.3,43.9,122.7,131.0,6.8,2.4,14.7,OK
-DHL.DE,Deutsche Post DHL,Logistics,89.5,8.7,88.1,66.8,10.3,1.0,18.1,OK
+SAP.DE,SAP SE,Technology,210.4,12.3,39.4,212.4,17.2,5.3,26.6,OK
+IFX.DE,Infineon Technologies,Technology,63.5,4.0,16.4,58.4,16.0,3.9,39.4,OK
+SHL.DE,Siemens Healthineers,Healthcare,61.2,4.1,23.6,48.9,15.0,2.6,22.2,OK
+SRT.DE,Sartorius AG,Healthcare,20.5,1.0,3.7,15.6,21.0,5.6,71.5,OK
+MRK.DE,Merck KGaA,Healthcare,73.4,6.1,21.4,65.9,12.1,3.4,34.3,OK
+BAYN.DE,Bayer AG,Healthcare,88.9,11.5,45.8,55.0,7.8,1.9,,OK
+FRE.DE,Fresenius SE,Healthcare,39.3,3.1,23.6,29.0,12.7,1.7,18.2,OK
+QIA.DE,Qiagen NV,Healthcare,10.2,0.8,2.1,9.3,13.5,4.8,28.5,OK
+SIE.DE,Siemens AG,Industrials,239.0,13.5,83.4,198.7,17.7,2.9,24.2,OK
+ENR.DE,Siemens Energy,Industrials,96.9,6.5,44.2,104.9,14.9,2.2,27.6,OK
+RHM.DE,Rheinmetall AG,Industrials,40.9,2.5,12.3,37.4,16.3,3.3,28.2,OK
+MTX.DE,MTU Aero Engines,Industrials,19.8,1.4,9.5,18.6,13.9,2.1,20.0,OK
+KGX.DE,KION Group,Industrials,11.4,1.7,11.6,4.0,6.6,1.0,10.8,OK
+HEI.DE,Heidelberg Materials,Industrials,40.9,4.1,21.7,32.0,10.0,1.9,15.9,OK
+BNR.DE,Brenntag SE,Industrials,10.7,1.1,15.7,7.7,9.9,0.7,20.4,OK
+AIR.DE,Airbus SE,Industrials,160.3,9.0,76.6,158.3,17.9,2.1,25.7,OK
+BMW.DE,BMW AG,Automotive,139.7,13.3,126.2,34.8,10.5,1.1,5.8,EV adj. reqd
+MBG.DE,Mercedes-Benz Group,Automotive,112.9,13.1,128.1,35.5,8.6,0.9,6.7,EV adj. reqd
+CON.DE,Continental AG,Automotive,21.3,3.5,18.4,15.2,6.1,1.2,19.5,EV adj. reqd
+DTG.DE,Daimler Truck,Automotive,52.7,4.2,46.6,34.4,12.5,1.1,24.5,EV adj. reqd
+PAH3.DE,Porsche SE,Automotive,12.3,-0.1,,7.3,-203.0,,,N/M – holding co
+P911.DE,Porsche AG,Automotive,46.1,5.0,34.7,42.7,9.2,1.3,19.5,OK
+VOW3.DE,Volkswagen AG,Automotive,260.0,28.8,316.6,33.3,9.0,0.8,31.5,EV adj. reqd
+ALV.DE,Allianz SE,Financials,147.5,20.0,119.6,169.5,7.4,1.2,14.9,N/M – insurer
+MUV2.DE,Munich Re,Financials,73.1,,63.3,72.1,,1.2,10.6,N/M – insurer
+DBK.DE,Deutsche Bank,Financials,-39.4,,30.7,53.7,,-1.3,8.7,N/M – bank
+CBK.DE,Commerzbank,Financials,-32.5,,12.1,34.7,,-2.7,11.0,N/M – bank
+DB1.DE,Deutsche Boerse,Financials,,3.5,8.0,55.5,,,25.7,OK
+HNR1.DE,Hannover Re,Financials,31.7,3.4,22.8,34.9,9.3,1.4,12.6,N/M – insurer
+VNA.DE,Vonovia SE,Financials,61.9,2.3,6.0,15.9,26.7,10.4,10.4,N/M – REIT
+BAS.DE,BASF SE,Chemicals,62.1,6.3,63.6,43.8,9.9,1.0,22.0,OK
+SY1.DE,Symrise AG,Chemicals,15.5,0.7,4.9,13.7,21.1,3.2,56.4,OK
+BEI.DE,Beiersdorf AG,Consumer,14.9,1.6,9.6,17.7,9.5,1.6,18.8,OK
+HEN3.DE,Henkel AG,Consumer,38.1,3.3,20.4,35.6,11.7,1.9,18.8,OK
+ZAL.DE,Zalando SE,Consumer,7.1,0.7,13.7,6.7,10.0,0.5,120.0,OK
+ADS.DE,Adidas AG,Consumer,32.9,3.0,26.7,27.6,11.1,1.2,17.6,OK
+RWE.DE,RWE AG,Energy,65.1,1.0,16.9,45.9,64.9,3.9,61.9,OK
+EOAN.DE,E.ON SE,Energy,96.3,11.0,76.2,49.4,8.8,1.3,11.2,OK
+DTE.DE,Deutsche Telekom,Telecom,296.4,43.9,122.7,130.0,6.8,2.4,14.6,OK
+DHL.DE,Deutsche Post DHL,Logistics,86.5,8.7,88.1,63.9,9.9,1.0,17.2,OK
